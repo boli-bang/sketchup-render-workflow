@@ -78,6 +78,8 @@ Interior work must be more careful than exterior work because missing informatio
 
 Before choosing room cameras, read the floor structure from plan views. Do not scatter cameras into the model first.
 
+When the interior reference already contains a clear SU linework scene, furniture layout, color palette, and material intent, treat it as fidelity render mode rather than exploratory design completion. Render directly at final-delivery quality: strict composition and object-position preservation, high-end materials, cinematic natural light, realistic residential texture, and controlled filmic color. Do not first create a generic or lower-quality version unless the user explicitly asks for rough exploration.
+
 Preserve:
 
 - Architectural shell, openings, ceiling heights, structural walls, stairs, window locations, and view direction.
@@ -134,6 +136,17 @@ Carry over the exterior camera lessons before spending time rendering:
 - Export one test image per interior scene type first: wide room, material detail, view toward window, and circulation/threshold.
 - If the room is empty, first ask or infer the room function. Do not furnish an undefined space blindly.
 - Use plan-derived room zones before placing cameras; if the plan has not been interpreted, stop and do that first.
+
+## Highest-Standard Interior Render Defaults
+
+Use these defaults for interior SU linework or already-styled interior references:
+
+- Preserve the original crop, camera perspective, verticals, furniture count, furniture placement, object positions, color intent, and architectural details.
+- Upgrade material realism immediately: limewash/plaster microtexture, real wood grain, honed stone, woven fabric, brushed or powder-coated metal, clear glass reflections, ceramic glaze, tactile rugs and upholstery.
+- Use cinematic but natural lighting: soft daylight, warm late-afternoon or diffused window light when appropriate, gentle directional shadows, realistic exposure, quiet filmic grading, and no harsh HDR.
+- Keep the result feeling like a real designed living space rather than a glossy showroom.
+- Avoid adding furniture, plants, decor clutter, people, logos, text, new windows, or architectural elements unless the user requested them.
+- If a refinement pass is needed, refine material and light while locking the composition instead of reinterpreting the design.
 
 Suggested first-pass interior scene set:
 
