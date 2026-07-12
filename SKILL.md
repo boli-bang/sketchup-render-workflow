@@ -24,6 +24,7 @@ If the model lacks landscape, interior, or soft furnishing design and the user w
 7. Generate a contact sheet with `scripts/make_contact_sheet.py` whenever there are many reference or rendered images.
 8. Prompt image generation from each reference with strict fidelity language. Do not add people, cars, logos, furniture, or new architectural elements unless requested or confirmed through design completion mode.
    - For interior SketchUp linework or existing interior scenes, default directly to final-delivery quality: strict SU design fidelity, high-end material realism, cinematic natural light, realistic lived-in texture, and controlled filmic color. Do not generate a lower-quality "normal version" first unless the user asks for rough exploration.
+   - For white/clay model interiors, treat the white model as the hard structure source and any rendered image as style reference only; preserve model proportions, camera, cabinetry, shelves, sofa modules, ceiling, openings, and furniture placement before applying style.
 9. After the user downloads rendered images, use `scripts/organize_render_images.py` to rename the final set and move duplicates to `_重复备份`.
 10. Preserve intermediate references and logs. Never delete duplicates unless the user explicitly asks.
 

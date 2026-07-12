@@ -148,6 +148,35 @@ Use these defaults for interior SU linework or already-styled interior reference
 - Avoid adding furniture, plants, decor clutter, people, logos, text, new windows, or architectural elements unless the user requested them.
 - If a refinement pass is needed, refine material and light while locking the composition instead of reinterpreting the design.
 
+## White-Model Structure Lock
+
+When a white/clay SketchUp model is supplied, treat it as the authoritative structure and proportion source, not a loose concept sketch. Render style is allowed to change, but the model's design structure is not.
+
+Preserve from the white model:
+
+- panoramic crop, camera distance, field of view, and amount of empty floor or breathing room;
+- room proportions, wall planes, openings, dark passages, windows, and ceiling/soffit/cove geometry;
+- built-in cabinetry panel divisions, shelf grids, niche openings, console/fireplace blocks, and all visible joinery proportions;
+- furniture scale, module count, positions, and orientation, especially sofas, dining tables, chairs, coffee tables, beds, and fixed millwork;
+- vertical alignment and original spatial hierarchy.
+
+When using two references, assign roles explicitly:
+
+- **Structure reference**: the white/clay model; all geometry, proportions, camera, crop, and placement come from this image.
+- **Style reference**: a previous render or mood image; transfer only material palette, light quality, color mood, styling density, and atmosphere.
+
+Do not let the style reference overwrite structure. If the AI changes sofa scale, shelf divisions, cabinet layout, ceiling levels, camera crop, or room proportions, reject the image and rerun with stricter structure-lock language.
+
+Preferred style transfer for the tested modern mid-century / Ando-inspired direction:
+
+- modern mid-century warmth: walnut wood, caramel leather, cream boucle, muted olive/tobacco cushions, terracotta or amber ceramics, warm stone neutrals;
+- restrained Ando-inspired materiality: fine plaster, smooth concrete or microcement on existing planes, precise shadow reveals, strong natural light cuts, quiet geometry;
+- warm integrated LED strips only where the white model already supports them: existing ceiling coves, shelf openings, and niches;
+- richer materials without structural redesign: satin cream cabinet panels, walnut shelf interiors, honed travertine or limestone floors/tables, dark bronze or black small hardware;
+- one small calm pet may be added for warmth only if the user requested animals; keep it low, small, and non-disruptive.
+
+Structure fidelity is more important than style richness. A calmer image that preserves the white model is better than a beautiful render that redesigns the room.
+
 Suggested first-pass interior scene set:
 
 1. Main living room wide view.
